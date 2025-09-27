@@ -1,0 +1,458 @@
+/* RESPONSIVE DESIGN */
+
+/* Large tablets and small desktops */
+@media screen and (max-width: 1200px) {
+    .container {
+        padding: 0 var(--spacing-lg);
+    }
+    
+    .hero-content,
+    .about-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+        text-align: center;
+    }
+    
+    .hero-text {
+        order: 2;
+    }
+    
+    .hero-image {
+        order: 1;
+    }
+    
+    .skills-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: var(--spacing-xl);
+    }
+}
+
+/* Tablets and medium screens */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+    
+    /* Navigation */
+    .nav-links {
+        display: none;
+    }
+    
+    .hamburger-menu {
+        display: flex;
+    }
+    
+    .nav-actions {
+        gap: var(--spacing-md);
+    }
+    
+    .theme-toggle {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Typography */
+    .hero-title {
+        font-size: var(--font-size-4xl);
+        line-height: 1.1;
+    }
+    
+    .section-title {
+        font-size: var(--font-size-3xl);
+    }
+    
+    .hero-subtitle {
+        font-size: var(--font-size-xl);
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: var(--spacing-2xl) 0;
+        min-height: 90vh;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--spacing-md);
+        width: 100%;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+    
+    /* About Section */
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .about-card {
+        padding: var(--spacing-lg);
+    }
+    
+    /* Skills Section */
+    .skills-category {
+        padding: var(--spacing-lg);
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .skill-item {
+        padding: var(--spacing-md);
+    }
+    
+    /* Projects */
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    /* Contact */
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-form-wrapper {
+        padding: var(--spacing-lg);
+    }
+    
+    /* Images */
+    .image-container {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .about-img {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+/* Mobile phones and small screens */
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+    
+    /* Navigation */
+    .navbar {
+        padding: var(--spacing-md) 0;
+    }
+    
+    .nav-container {
+        padding: 0 var(--spacing-md);
+    }
+    
+    .theme-toggle {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .theme-toggle i {
+        font-size: var(--font-size-base);
+    }
+    
+    /* Typography */
+    .hero-title {
+        font-size: var(--font-size-3xl);
+        line-height: 1.1;
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .section-title {
+        font-size: var(--font-size-2xl);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .hero-subtitle {
+        font-size: var(--font-size-lg);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .hero-greeting {
+        font-size: var(--font-size-base);
+    }
+    
+    .hero-description {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: var(--spacing-xl) 0;
+        min-height: 85vh;
+    }
+    
+    .hero-content {
+        gap: var(--spacing-xl);
+    }
+    
+    .hero-buttons {
+        width: 100%;
+        gap: var(--spacing-sm);
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        padding: var(--spacing-md) var(--spacing-lg);
+        font-size: var(--font-size-sm);
+    }
+    
+    .social-links {
+        justify-content: center;
+        gap: var(--spacing-md);
+    }
+    
+    .social-link {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* Images */
+    .image-container {
+        width: 220px;
+        height: 220px;
+        padding: 6px;
+    }
+    
+    .about-img {
+        width: 220px;
+        height: 220px;
+    }
+    
+    /* About Section */
+    .about {
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    .about-cards {
+        gap: var(--spacing-sm);
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .about-card {
+        padding: var(--spacing-md);
+    }
+    
+    .about-card h3 {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-xs);
+    }
+    
+    .about-card p {
+        font-size: var(--font-size-xs);
+    }
+    
+    .card-icon {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    /* Skills Section */
+    .skills {
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    .skills-category {
+        padding: var(--spacing-md);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .category-title {
+        font-size: var(--font-size-lg);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .skill-item {
+        padding: var(--spacing-sm) var(--spacing-md);
+        gap: var(--spacing-sm);
+    }
+    
+    .skill-item i {
+        font-size: var(--font-size-lg);
+        width: 24px;
+    }
+    
+    .skill-name {
+        font-size: var(--font-size-sm);
+    }
+    
+    .skill-level {
+        font-size: 0.6rem;
+        padding: 2px var(--spacing-xs);
+    }
+    
+    /* Projects */
+    .projects {
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    .project-info {
+        padding: var(--spacing-md);
+    }
+    
+    .project-title {
+        font-size: var(--font-size-lg);
+        margin-bottom: var(--spacing-xs);
+    }
+    
+    .project-description {
+        font-size: var(--font-size-sm);
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .tech-tag {
+        font-size: 0.6rem;
+        padding: 2px var(--spacing-xs);
+    }
+    
+    /* Contact */
+    .contact {
+        padding: var(--spacing-2xl) 0;
+    }
+    
+    .contact-item {
+        padding: var(--spacing-md);
+        gap: var(--spacing-md);
+    }
+    
+    .contact-icon {
+        width: 40px;
+        height: 40px;
+        font-size: var(--font-size-base);
+    }
+    
+    .contact-details h3 {
+        font-size: var(--font-size-base);
+    }
+    
+    .contact-details p {
+        font-size: var(--font-size-sm);
+    }
+    
+    .contact-form-wrapper {
+        padding: var(--spacing-md);
+    }
+    
+    .form-group input,
+    .form-group textarea {
+        padding: var(--spacing-sm);
+        font-size: var(--font-size-sm);
+    }
+    
+    .form-group label {
+        font-size: var(--font-size-sm);
+    }
+    
+    /* Footer */
+    .footer {
+        padding: var(--spacing-2xl) 0 var(--spacing-lg);
+    }
+    
+    .footer-info h3 {
+        font-size: var(--font-size-xl);
+    }
+    
+    .footer-info p {
+        font-size: var(--font-size-sm);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .footer-social {
+        gap: var(--spacing-sm);
+    }
+    
+    .footer-social .social-link {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .footer-links h4 {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .footer-links a {
+        font-size: var(--font-size-sm);
+    }
+    
+    /* Section spacing */
+    .section-header {
+        margin-bottom: var(--spacing-2xl);
+    }
+    
+    .section-subtitle {
+        font-size: var(--font-size-xs);
+        margin-bottom: var(--spacing-xs);
+    }
+}
+
+/* Extra small screens (very small phones) */
+@media screen and (max-width: 360px) {
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .nav-container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .hero-title {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .section-title {
+        font-size: var(--font-size-xl);
+    }
+    
+    .image-container {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .about-img {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .hero-buttons .btn {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-size-xs);
+    }
+    
+    .skills-category,
+    .contact-form-wrapper,
+    .about-card,
+    .contact-item {
+        padding: var(--spacing-sm);
+    }
+    
+    .project-info {
+        padding: var(--spacing-sm);
+    }
+    
+    .footer-info h3 {
+        font-size: var(--font-size-lg);
+    }
+}

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clement Palmer - Full Stack Developer</title>
+    <meta name="description" content="Clement Palmer - Professional Full Stack Developer specializing in Python, JavaScript, React, and Django. View my portfolio and get in touch.">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <nav class="navbar" id="desktop-nav">
+        <div class="nav-container">
+          <div class="logo">
+            <span class="logo-text">Clement Palmer</span>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#experience" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <div class="nav-actions">
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+              <i class="fas fa-moon"></i>
+            </button>
+            <div class="hamburger-menu" id="hamburger-nav">
+              <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+          <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link" onclick="toggleMenu()">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link" onclick="toggleMenu()">About</a></li>
+            <li><a href="#experience" class="mobile-nav-link" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="#projects" class="mobile-nav-link" onclick="toggleMenu()">Projects</a></li>
+            <li><a href="#contact" class="mobile-nav-link" onclick="toggleMenu()">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <p class="hero-greeting">Hello, I'm</p>
+              <h1 class="hero-title">Clement Palmer</h1>
+              <p class="hero-subtitle">Full Stack Developer</p>
+              <p class="hero-description">
+                Passionate about creating innovative web solutions with modern technologies. 
+                Specializing in Python, JavaScript, React, and Django development.
+              </p>
+              <div class="hero-buttons">
+                <a href="./assets/CLEM_RESUME.pdf" target="_blank" class="btn btn-primary">
+                  <i class="fas fa-download"></i>
+                  Download Resume
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                  <i class="fas fa-envelope"></i>
+                  Get In Touch
+                </a>
+              </div>
+              <div class="social-links">
+                <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="hero-image">
+              <div class="image-container">
+                <img src="./assets/Clems-profile.png" alt="Clement Palmer - Full Stack Developer" class="profile-img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle">Get To Know More</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <div class="about-content">
+            <div class="about-image">
+              <img src="./assets/Clems-pic.png" alt="Clement Palmer" class="about-img" />
+            </div>
+            <div class="about-info">
+              <div class="about-cards">
+                <div class="about-card">
+                  <div class="card-icon">
+                    <i class="fas fa-code"></i>
+                  </div>
+                  <h3>Experience</h3>
+                  <p>2+ years<br />Full Stack Development</p>
+                </div>
+                <div class="about-card">
+                  <div class="card-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                  </div>
+                  <h3>Education</h3>
+                  <p>B.Sc. ICT Education (UEW)<br />B.Sc. Computer Science (UOP)</p>
+                </div>
+              </div>
+              <div class="about-text">
+                <p>
+                  I'm Clement Baffour Palmer, a passionate full-stack developer with a strong foundation in 
+                  Python, JavaScript, React, HTML, and CSS. I enjoy creating responsive and interactive web 
+                  applications that provide excellent user experiences.
+                </p>
+                <p>
+                  Whether it's building dynamic websites with modern frontend frameworks or developing powerful 
+                  backend systems using Python and Django, I am always eager to learn and improve. My passion 
+                  for technology extends beyond development to areas like ICT, music, and voice technology.
+                </p>
+                <p>
+                  This portfolio showcases some of my best work, demonstrating my skills in full-stack development. 
+                  Feel free to explore my projects, and don't hesitate to contact me for potential collaborations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Skills Section -->
+      <section id="experience" class="skills">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle">Explore My</p>
+            <h2 class="section-title">Technical Skills</h2>
+          </div>
+          <div class="skills-content">
+            <div class="skills-category">
+              <h3 class="category-title">Frontend Development</h3>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <i class="fab fa-html5"></i>
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-css3-alt"></i>
+                  <span class="skill-name">CSS3</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-js-square"></i>
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-react"></i>
+                  <span class="skill-name">React</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fas fa-palette"></i>
+                  <span class="skill-name">Tailwind CSS</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="skills-category">
+              <h3 class="category-title">Backend Development</h3>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <i class="fab fa-python"></i>
+                  <span class="skill-name">Python</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fas fa-server"></i>
+                  <span class="skill-name">Django</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-node-js"></i>
+                  <span class="skill-name">Node.js</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fas fa-database"></i>
+                  <span class="skill-name">SQL</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-php"></i>
+                  <span class="skill-name">PHP</span>
+                  <span class="skill-level">Basic</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="skills-category">
+              <h3 class="category-title">Tools & Technologies</h3>
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <i class="fab fa-git-alt"></i>
+                  <span class="skill-name">Git</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-github"></i>
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fas fa-code"></i>
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-item">
+                  <i class="fab fa-figma"></i>
+                  <span class="skill-name">Figma</span>
+                  <span class="skill-level">Intermediate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle">Browse My Recent</p>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-image">
+                <img src="./assets/project-1.png" alt="Voice Recorder Application" />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="https://github.com/" target="_blank" class="project-link">
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://github.com/" target="_blank" class="project-link">
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Voice Recorder</h3>
+                <p class="project-description">
+                  A modern voice recording application built with JavaScript and Web Audio API. 
+                  Features real-time audio visualization and multiple export formats.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Web Audio API</span>
+                  <span class="tech-tag">HTML5</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <img src="./assets/project-2.png" alt="Expense Tracker Application" />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="https://github.com/" target="_blank" class="project-link">
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://github.com/" target="_blank" class="project-link">
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Expense Tracker</h3>
+                <p class="project-description">
+                  A comprehensive expense tracking application with data visualization, 
+                  budget management, and detailed financial reporting capabilities.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Django</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-image">
+                <img src="./assets/Todo-img.png" alt="Task Management Application" />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a href="https://github.com/ClementBaffourPalmer/Password_generator" target="_blank" class="project-link">
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://github.com/" target="_blank" class="project-link">
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Task Management App</h3>
+                <p class="project-description">
+                  A full-featured task management system with team collaboration, 
+                  deadline tracking, and progress monitoring capabilities.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">MongoDB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle">Get In Touch</p>
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-description">
+              Have a project in mind? I'd love to hear about it. Let's discuss how we can bring your ideas to life.
+            </p>
+          </div>
+          <div class="contact-content">
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Email</h3>
+                  <p>clement.palmer@example.com</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Phone</h3>
+                  <p>+233 XX XXX XXXX</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-details">
+                  <h3>Location</h3>
+                  <p>Ghana</p>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-wrapper">
+              <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                <input type="hidden" name="access_key" value="7aa34826-7871-4af7-8a8c-6097b8cee2f6">
+                <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+                <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+                  </div>
+                </div>
+                
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <input type="text" id="subject" name="custom_subject" placeholder="Project Discussion" required />
+                </div>
+                
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary submit-btn">
+                  <i class="fas fa-paper-plane"></i>
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <h3>Clement Palmer</h3>
+            <p>Full Stack Developer passionate about creating innovative web solutions.</p>
+            <div class="footer-social">
+              <a href="https://linkedin.com/" target="_blank" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="https://github.com/" target="_blank" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="mailto:clement.palmer@example.com" class="social-link">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#experience">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Clement Palmer. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+      <script src="script.js"></script>
+    </body>
+  </html>
